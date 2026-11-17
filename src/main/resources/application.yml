@@ -3,4 +3,4 @@ spring:
     name: UserManagementApplication
   profiles:
     active:
-      - dev
+      - prod
